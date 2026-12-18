@@ -1,4 +1,4 @@
-![Muhammad Hamza — Data Science, Backend and Flutter](./hamza.svg)
+![Muhammad Hamza — Data Science, Backend and Flutter](./hamza.svg?v=2)
 
 <p align="center"><a href="https://www.linkedin.com/in/mhamzyy"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mhamzy2004-spec?tab=repositories">Browse repositories ↗</a></p>
 
@@ -40,3 +40,5 @@ I'm working toward a career in **data science and AI**, with a particular intere
 ## GitHub activity
 
 ![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmhamzy2004-spec&query=%24.public_repos&label=Public%20repositories&color=16796B&logo=github) ![GitHub followers](https://img.shields.io/github/followers/mhamzy2004-spec?label=Followers&style=flat&color=16796B)
+
+![56 contributions by month and weekday through 18 December 2026. March led with 19, and Thursday with 13.](./contributions.svg)
