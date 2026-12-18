@@ -14,6 +14,6 @@ I study Software Engineering at COMSATS University Islamabad, Abbottabad Campus,
 | [Titanic Survival Prediction](https://github.com/mhamzy2004-spec/Titanic-Survival-Prediction-AI) | A Python classification model that uses passenger records to predict survival. |
 | [Amazon Sales Report](https://github.com/mhamzy2004-spec/Amazon_Sales_Report-) | A Python project for analyzing Amazon sales data. |
 
-[Explore all repositories](https://github.com/mhamzy2004-spec?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/muhammad-hamza-75588b263/)
+[Explore all repositories](https://github.com/mhamzy2004-spec?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/mhamzyy)
 
 ![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmhamzy2004-spec&query=%24.public_repos&label=Public%20repositories&color=16796B&logo=github) ![GitHub followers](https://img.shields.io/github/followers/mhamzy2004-spec?label=Followers&style=flat&color=16796B)
