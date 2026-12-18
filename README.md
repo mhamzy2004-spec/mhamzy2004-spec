@@ -1,32 +1,42 @@
-# 👋 Hi, I'm Muhammad Hamza
+![Muhammad Hamza — Data Science, Backend and Flutter](./hamza.svg)
 
-**Aspiring Data Scientist · Backend & Flutter Developer**
+<p align="center"><a href="https://www.linkedin.com/in/mhamzyy"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mhamzy2004-spec?tab=repositories">Browse repositories ↗</a></p>
 
-I'm a Software Engineering undergraduate at **COMSATS University Islamabad, Abbottabad Campus**. I enjoy working on both sides of a data project, from cleaning a dataset and building a predictive model to developing the API and mobile app that people use.
+## Hi, I'm Hamza 👋
 
-I'm working toward a career in **data science and AI**. My current focus is finding patterns in data, making predictions with machine learning, and explaining the results through interactive dashboards.
+I'm an **aspiring data scientist and backend & Flutter developer** studying Software Engineering at **COMSATS University Islamabad, Abbottabad Campus**. I like following a question all the way from a raw dataset to a working app. Sometimes that means comparing predictions in a dashboard. Other times it means building the API behind a mobile feature.
 
-## Selected projects
+I'm working toward a career in **data science and AI**, with a particular interest in predictive modeling and data visualization.
 
-| Project | Highlights |
-| --- | --- |
-| **Intelligent Prescription & Medication Adherence Assistant** | My ongoing final year project brings together a mobile app, backend services, and AI-assisted features to help people manage prescriptions and medication routines. |
-| **Voice Reminder App** | I built a reminder app with Flutter and Firebase that earned **3rd place in a university competition**. |
-| **[Adaptive Quiz Generator](https://github.com/mhamzy2004-spec/AdaptiveQuiz)** | I used machine learning, Flask, and MySQL to build a learning platform that generates adaptive quizzes. |
-| **Sales Performance Dashboard** | I built an interactive Power BI dashboard to help users explore sales trends and compare performance. |
-| **Automated Data Cleaning Pipeline** | I automated repetitive data cleaning and preprocessing steps in Python to prepare raw datasets for analysis. |
+> **IN PROGRESS &nbsp; / &nbsp; FINAL YEAR PROJECT**
+>
+> ### Intelligent Prescription & Medication Adherence Assistant
+> I'm building a mobile assistant to help people keep track of prescriptions and medication routines. My work connects the mobile interface to backend services and integrates AI-assisted healthcare features.
 
-## Internship experience
+## Selected work
 
-- **Code Celix** · AI/ML Engineering Intern
-- **HayatDev** · Mobile Application Development Intern
+<table>
+<tr><td width="50%" valign="top"><sub>PROJECT 01</sub><h3>Voice Reminder App</h3><p>I built a mobile reminder app that earned <strong>3rd place</strong> in a university competition.</p><code>Flutter · Firebase</code></td>
+<td width="50%" valign="top"><sub>PROJECT 02</sub><h3><a href="https://github.com/mhamzy2004-spec/AdaptiveQuiz">Adaptive Quiz Generator</a></h3><p>A learning platform that uses machine learning to generate adaptive quizzes.</p><code>Python · Flask · MySQL</code></td></tr>
+<tr><td width="50%" valign="top"><sub>PROJECT 03</sub><h3>Sales Performance Dashboard</h3><p>An interactive dashboard for comparing sales performance and exploring trends.</p><code>Power BI</code></td>
+<td width="50%" valign="top"><sub>PROJECT 04</sub><h3>Automated Data Cleaning Pipeline</h3><p>A reusable workflow that prepares raw datasets for analysis by automating repetitive cleaning steps.</p><code>Python</code></td></tr>
+</table>
 
-## Tools I use
+**More machine learning projects** &nbsp; [Stock price forecasting](https://github.com/mhamzy2004-spec/Stock-Price-Prediction-AI) · [Titanic survival prediction](https://github.com/mhamzy2004-spec/Titanic-Survival-Prediction-AI)
 
-- **Data science & analytics** · Python, R, SQL, Power BI
-- **Backend & databases** · Flask, FastAPI, MySQL, Firebase
-- **Mobile & application development** · Flutter, Java
+## My toolkit
 
-[Explore all repositories](https://github.com/mhamzy2004-spec?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/mhamzyy)
+| Area | Technologies |
+| :--- | :--- |
+| **Data & analytics** | ![Python](https://img.shields.io/badge/Python-322454?style=flat-square&logo=python&logoColor=FFCA91) ![R](https://img.shields.io/badge/R-322454?style=flat-square&logo=r&logoColor=FFCA91) ![Power BI](https://img.shields.io/badge/Power%20BI-322454?style=flat-square) |
+| **Backend & databases** | ![Flask](https://img.shields.io/badge/Flask-322454?style=flat-square&logo=flask&logoColor=FFCA91) ![FastAPI](https://img.shields.io/badge/FastAPI-322454?style=flat-square&logo=fastapi&logoColor=FFCA91) ![SQL](https://img.shields.io/badge/SQL-322454?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-322454?style=flat-square&logo=mysql&logoColor=FFCA91) |
+| **App development** | ![Flutter](https://img.shields.io/badge/Flutter-322454?style=flat-square&logo=flutter&logoColor=FFCA91) ![Firebase](https://img.shields.io/badge/Firebase-322454?style=flat-square&logo=firebase&logoColor=FFCA91) ![Java](https://img.shields.io/badge/Java-322454?style=flat-square) |
+
+## Internships
+
+**Code Celix** &nbsp; · &nbsp; AI/ML Engineering  
+**HayatDev** &nbsp; · &nbsp; Mobile Application Development
+
+## GitHub activity
 
 ![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmhamzy2004-spec&query=%24.public_repos&label=Public%20repositories&color=16796B&logo=github) ![GitHub followers](https://img.shields.io/github/followers/mhamzy2004-spec?label=Followers&style=flat&color=16796B)
