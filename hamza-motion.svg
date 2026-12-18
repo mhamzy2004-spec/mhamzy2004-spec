@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Muhammad Hamza — Data Science, Backend and Flutter</title>
+<defs><linearGradient id="bg"><stop stop-color="#09152b"/><stop offset="1" stop-color="#212950"/></linearGradient><pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#c9afff" opacity=".22"/></pattern></defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><rect x="680" width="510" height="300" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif" x="60"><text x="62" y="74" font-family="monospace" font-size="19" letter-spacing="4" fill="#ffc380">MH  /  DEVELOPER PORTFOLIO</text><style>@keyframes first{0%,3%{opacity:0;transform:translateY(18px)}20%,88%{opacity:1;transform:translateY(0)}100%{opacity:0}}@keyframes last{0%,24%{opacity:0;transform:translateX(28px)}42%,88%{opacity:1;transform:translateX(0)}100%{opacity:0}}.first{animation:first 5s infinite}.last{animation:last 5s infinite}@media(prefers-reduced-motion:reduce){.first,.last{animation:none}}</style><text class="first" x="58" y="165" font-size="72" font-weight="700" textLength="370" lengthAdjust="spacingAndGlyphs" fill="#43ACFF">Muhammad</text><text class="last" x="455" y="165" font-size="72" font-weight="700" textLength="213" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">Hamza</text><text x="62" y="226" font-size="29" fill="#e0d5ff">Data Science   ·   Backend   ·   Flutter</text></g>
+<g fill="none" stroke-width="2"><path stroke="#ffb971" opacity="0.40" d="M720 224 C850 225 895 -110 1000 118 S1150 88 1200 65"/>
+<path stroke="#67B9FF" opacity="0.42" d="M720 227 C850 216 895 -89 1000 123 S1150 85 1200 70"/>
+<path stroke="#67B9FF" opacity="0.44" d="M720 230 C850 207 895 -68 1000 128 S1150 82 1200 75"/>
+<path stroke="#67B9FF" opacity="0.47" d="M720 233 C850 198 895 -47 1000 133 S1150 79 1200 80"/>
+<path stroke="#67B9FF" opacity="0.49" d="M720 236 C850 189 895 -26 1000 138 S1150 76 1200 85"/>
+<path stroke="#67B9FF" opacity="0.51" d="M720 239 C850 180 895 -5 1000 143 S1150 73 1200 90"/>
+<path stroke="#ffb971" opacity="0.53" d="M720 242 C850 171 895 16 1000 148 S1150 70 1200 95"/>
+<path stroke="#67B9FF" opacity="0.55" d="M720 245 C850 162 895 37 1000 153 S1150 67 1200 100"/>
+<path stroke="#67B9FF" opacity="0.58" d="M720 248 C850 153 895 58 1000 158 S1150 64 1200 105"/>
+<path stroke="#67B9FF" opacity="0.60" d="M720 251 C850 144 895 79 1000 163 S1150 61 1200 110"/>
+<path stroke="#67B9FF" opacity="0.62" d="M720 254 C850 135 895 100 1000 168 S1150 58 1200 115"/>
+<path stroke="#67B9FF" opacity="0.64" d="M720 257 C850 126 895 121 1000 173 S1150 55 1200 120"/>
+<path stroke="#ffb971" opacity="0.66" d="M720 260 C850 117 895 142 1000 178 S1150 52 1200 125"/>
+<path stroke="#67B9FF" opacity="0.69" d="M720 263 C850 108 895 163 1000 183 S1150 49 1200 130"/>
+<path stroke="#67B9FF" opacity="0.71" d="M720 266 C850 99 895 184 1000 188 S1150 46 1200 135"/>
+<path stroke="#67B9FF" opacity="0.73" d="M720 269 C850 90 895 205 1000 193 S1150 43 1200 140"/>
+<path stroke="#67B9FF" opacity="0.75" d="M720 272 C850 81 895 226 1000 198 S1150 40 1200 145"/>
+<path stroke="#67B9FF" opacity="0.77" d="M720 275 C850 72 895 247 1000 203 S1150 37 1200 150"/>
+<path stroke="#ffb971" opacity="0.80" d="M720 278 C850 63 895 268 1000 208 S1150 34 1200 155"/>
+<path stroke="#67B9FF" opacity="0.82" d="M720 281 C850 54 895 289 1000 213 S1150 31 1200 160"/>
+<path stroke="#67B9FF" opacity="0.84" d="M720 284 C850 45 895 310 1000 218 S1150 28 1200 165"/>
+<path stroke="#67B9FF" opacity="0.86" d="M720 287 C850 36 895 331 1000 223 S1150 25 1200 170"/>
+<path stroke="#67B9FF" opacity="0.88" d="M720 290 C850 27 895 352 1000 228 S1150 22 1200 175"/>
+<path stroke="#67B9FF" opacity="0.91" d="M720 293 C850 18 895 373 1000 233 S1150 19 1200 180"/></g>
+<circle cx="1080" cy="72" r="18" fill="#ffbd78"/><circle cx="1080" cy="72" r="29" fill="none" stroke="#ffbd78" opacity=".5"><animate attributeName="r" values="24;34;24" dur="5s" repeatCount="indefinite"/></circle></svg>
