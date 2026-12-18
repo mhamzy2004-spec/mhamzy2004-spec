@@ -1,4 +1,4 @@
-![Muhammad Hamza — Data Science, Backend and Flutter](./hamza-motion.svg)
+![Muhammad Hamza — Machine learning & Data Science, Backend and Flutter](./hamza-motion.svg)
 
 <p align="center"><a href="https://www.linkedin.com/in/mhamzyy"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/mhamzy2004-spec?tab=repositories">Browse repositories ↗</a></p>
 
