@@ -1,0 +1,60 @@
+name: Refresh profile charts
+on:
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency: profile-charts
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw public contribution charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, calendar, datetime, json, os, subprocess
+          def api(*args):
+              return json.loads(subprocess.check_output(['gh','api',*args]))
+          repo=os.environ['GITHUB_REPOSITORY']
+          query='query { user(login:"mhamzy2004-spec") { contributionsCollection { contributionCalendar { weeks { contributionDays { date contributionCount } } } } } }'
+          weeks=api('graphql','-f','query='+query)['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+          days=sorted((datetime.date.fromisoformat(d['date']),d['contributionCount']) for w in weeks for d in w['contributionDays'])
+          assert len(days)>330
+          keys=sorted({(d.year,d.month) for d,n in days})[-12:]
+          month=[sum(n for d,n in days if (d.year,d.month)==key) for key in keys]
+          week=[sum(n for d,n in days if (d.year,d.month) in keys and d.weekday()==i) for i in range(7)]
+          assert sum(month)==sum(week)
+          s=['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" font-family="Arial,sans-serif"><rect width="1200" height="400" rx="24" fill="#10182e"/>']
+          def text(x,y,t,size=18,c='#d7e4ff',a='middle'):
+              s.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{c}" text-anchor="{a}">{t}</text>')
+          def bar(x,y,w,h,c):
+              s.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}" rx="5"/>')
+          text(34,49,f'{sum(month)} contributions',30,'white','start')
+          text(1160,48,datetime.date(*keys[0],1).strftime('%b %Y')+' – '+days[-1][0].strftime('%d %b %Y'),21,'#bdd3ff','end')
+          bar(34,73,1132,1,'#354261')
+          text(34,117,'By month',23,'#58baff','start')
+          text(775,117,'By weekday',23,'#ffc285','start')
+          for i,n in enumerate(month):
+              x=61+i*57
+              h=round(174*n/max(1,max(month)))
+              bar(x-16,340-h,32,h,'#4db3ff')
+              text(x,330-h,n)
+              text(x,369,calendar.month_abbr[keys[i][1]])
+          for i,n in enumerate(week):
+              y=145+33*i
+              text(775,y+16,calendar.day_abbr[i],18,'#d7e4ff','start')
+              bar(837,y,275,18,'#293654')
+              bar(837,y,round(275*n/max(1,max(week))),18,'#ffc285')
+              text(1151,y+16,n)
+          data=('\n'.join(s+['</svg>'])).encode()
+          path='repos/'+repo+'/contents/contributions.svg'
+          old=api(path)
+          if base64.b64decode(old['content'])!=data:
+              api(path,'-X','PUT','-f','sha='+old['sha'],'-f','message=Refresh contribution charts','-f','content='+base64.b64encode(data).decode())
+          print('Charts checked:',sum(month),days[-1][0])
