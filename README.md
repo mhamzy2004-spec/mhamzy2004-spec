@@ -1,18 +1,31 @@
-# Muhammad Hamza
+# 👋 Hi, I'm Muhammad Hamza
 
-**Python Developer · Data Science & Machine Learning**
+**Aspiring Data Scientist · Backend & Flutter Developer**
 
-I study Software Engineering at COMSATS University Islamabad, Abbottabad Campus, and intern at CodeCelix. I build Python dashboards that let people explore model predictions. I'm also working with R for data analysis.
+I'm a Software Engineering undergraduate at **COMSATS University Islamabad, Abbottabad Campus**. I enjoy working on both sides of a data project, from cleaning a dataset and building a predictive model to developing the API and mobile app that people use.
 
-![Python](https://img.shields.io/badge/Python-285781?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B83242?style=flat&logo=streamlit&logoColor=white)
+I'm working toward a career in **data science and AI**. My current focus is finding patterns in data, making predictions with machine learning, and explaining the results through interactive dashboards.
 
 ## Selected projects
 
-| Project | What I built |
+| Project | Highlights |
 | --- | --- |
-| [Stock Price Forecasting](https://github.com/mhamzy2004-spec/Stock-Price-Prediction-AI) | A Streamlit dashboard for exploring stock price forecasts from an LSTM network and linear regression. |
-| [Titanic Survival Prediction](https://github.com/mhamzy2004-spec/Titanic-Survival-Prediction-AI) | A Python classification model that uses passenger records to predict survival. |
-| [Amazon Sales Report](https://github.com/mhamzy2004-spec/Amazon_Sales_Report-) | A Python project for analyzing Amazon sales data. |
+| **Intelligent Prescription & Medication Adherence Assistant** | My ongoing final year project brings together a mobile app, backend services, and AI-assisted features to help people manage prescriptions and medication routines. |
+| **Voice Reminder App** | I built a reminder app with Flutter and Firebase that earned **3rd place in a university competition**. |
+| **[Adaptive Quiz Generator](https://github.com/mhamzy2004-spec/AdaptiveQuiz)** | I used machine learning, Flask, and MySQL to build a learning platform that generates adaptive quizzes. |
+| **Sales Performance Dashboard** | I built an interactive Power BI dashboard to help users explore sales trends and compare performance. |
+| **Automated Data Cleaning Pipeline** | I automated repetitive data cleaning and preprocessing steps in Python to prepare raw datasets for analysis. |
+
+## Internship experience
+
+- **Code Celix** · AI/ML Engineering Intern
+- **HayatDev** · Mobile Application Development Intern
+
+## Tools I use
+
+- **Data science & analytics** · Python, R, SQL, Power BI
+- **Backend & databases** · Flask, FastAPI, MySQL, Firebase
+- **Mobile & application development** · Flutter, Java
 
 [Explore all repositories](https://github.com/mhamzy2004-spec?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/mhamzyy)
 
